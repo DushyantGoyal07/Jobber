@@ -1,0 +1,4 @@
+job_id,company_name,job_title,job_url,status,date_processed,notes
+j1,TechCorp,AI Engineer,https://naukri.com/job/1,skipped,2026-03-15 23:47:04,Score: 0
+j1,TechCorp,AI Engineer,https://naukri.com/job/1,skipped,2026-03-16 21:39:10,Score: 1
+j1,TechCorp,AI Engineer,https://naukri.com/job/1,applied,2026-03-16 21:39:40,

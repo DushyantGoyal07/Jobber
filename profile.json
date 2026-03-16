@@ -1,0 +1,35 @@
+{
+  "name": "Dushyant Goyal",
+  "email": "youremail@example.com",
+  "phone": "+91 9123456789",
+  "location": "Delhi, India",
+  "linkedin": "https://linkedin.com/in/yourprofile",
+  "github": "https://github.com/yourprofile",
+  "portfolio": "https://yourportfolio.com",
+  "resume_path": "/Users/whitefang1611/Downloads/Resume_Kuldeep_Sharma.pdf",
+  "experience": "1 years",
+  "current_CTC": "3,60,000",
+  "expected_CTC": "700000",
+  "skills": [
+    "Python",
+    "Javascript",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "React",
+    "SQL",
+    "Docker",
+    "Langchain",
+    "Git"
+  ],
+  "preferences": {
+    "remote_only": false,
+    "willing_to_relocate": true,
+    "job_type": [
+      "Full-time"
+    ]
+  },
+  "credentials": {
+    "linkedin": "your_linkedin_password",
+    "naukri": "your_naukri_password"
+  }
+}
